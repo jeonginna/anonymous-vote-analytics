@@ -227,7 +227,7 @@ EDA 단계에서 특정 기능 하나보다 **초기 행동 자체의 강도**�
 
 D+10까지 재발신한 사용자 중 대부분이 이미 D+1 안에 행동했다. 가입 직후가 반복 행동 형성에 중요한 구간임을 확인했다.
 
-> 활성화·코호트 리텐션 지표는 [Activation & Retention Dashboard](https://datastudio.google.com/s/j9Fg-Icypcc) ([직접 링크](https://datastudio.google.com/reporting/cac796de-949f-4e07-8cd7-4f230b46ab41))에서 확인할 수 있다.
+> 활성화·코호트 리텐션 지표는 [Activation & Retention Dashboard](https://datastudio.google.com/s/j9Fg-Icypcc)에서 확인할 수 있다.
 
 ### G2 vs G1
 
