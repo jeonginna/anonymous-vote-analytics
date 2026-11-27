@@ -14,7 +14,7 @@
 >
 > 본 저장소에는 원본 데이터, DB 접속 정보, 실제 테이블·컬럼명을 포함하지 않는다. 분석 과정과 결과물만 개인 포트폴리오 목적으로 공개한다.
 
-[프로젝트 요약 PDF 보기](ananymous_vote_analysis_onepaper.pdf)
+[프로젝트 요약 PDF 보기](anonymous_vote_analysis_onepaper.pdf)
 
 ## 목차
 
